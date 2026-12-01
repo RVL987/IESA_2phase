@@ -1,0 +1,37 @@
+# Order matters: it is the model's output order.
+training_classes:
+  - bridge
+  - Clean
+  - Crack
+  - malformed_via
+  - Open_circuit
+  - Other
+  - Scratch_CMP
+  - viapinholedefect
+  - viavoiddefect
+
+# Class names used for Phase 2 evaluation.
+phase2_classes:
+  - Bridge
+  - CMP
+  - Clean
+  - Cracks
+  - LER
+  - Opens
+  - Other
+  - Vias
+
+# Training class -> Phase 2 class.
+# Inferred from the names: the original mapping was never recorded.
+# Check it against the Phase 2 rules before relying on the results.
+# LER has no training class, so the model can never predict it.
+training_to_phase2:
+  bridge: Bridge
+  Clean: Clean
+  Crack: Cracks
+  malformed_via: Vias
+  Open_circuit: Opens
+  Other: Other
+  Scratch_CMP: CMP
+  viapinholedefect: Vias
+  viavoiddefect: Vias
