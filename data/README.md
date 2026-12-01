@@ -4,8 +4,10 @@ Images are not tracked by git.
 
 Dataset link: <https://drive.google.com/file/d/1qOoRbfl7UOKl3At-ZgJiwWrNlG-Rgs-c/view?usp=sharing>
 
-The link comes from the original project README. Its contents have not been compared with the
-counts below.
+`Balanced_Dataset.zip` (about 2.4 GB) holds augmented training and validation folders. Its
+non-augmented images are the same 129 files counted below, so it adds no new source images. Its
+augmented copies were made by the old script with the noise bug; use `prepare_dataset.py` on the
+originals instead.
 
 ## Layout
 
@@ -26,6 +28,8 @@ One folder per class under `data/raw/`. The folder name is the class label.
 
 ## Known limitations
 
+- Each of `viapinholedefect` and `viavoiddefect` is a set of variations of one base picture, so
+  validation scores for them are optimistic.
 - Several classes are very small (`Crack` has 3 images). Metrics for them will not be meaningful.
 - Some screenshot filenames (timestamps) appear in more than one class folder. They may be crops of
   the same source image, so keep the original filenames and watch for train/validation leakage.

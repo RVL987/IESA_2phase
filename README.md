@@ -5,8 +5,42 @@ Semiconductor wafer and die defect classification with MobileNetV3-Small, export
 - **Phase 1, training:** prepare a balanced dataset, train a classifier and export it to ONNX.
 - **Phase 2, evaluation:** run the exported model on a labelled test set and report metrics.
 
-No accuracy results are published yet. They will be added once produced by this code on a
-documented test set.
+## Results
+
+**Validation results, not test results.** 39 held-out images, which were also used to choose the best
+epoch. No separate test set is available, so expect lower accuracy on new data.
+
+| Classes | Correct | Accuracy | Macro recall | Macro F1 |
+|---------|--------:|---------:|-------------:|---------:|
+| 9 training classes | 32 / 39 | 82.1% | 0.767 | 0.766 |
+| 8 Phase 2 names (provisional mapping, no LER samples) | 32 / 39 | 82.1% | 0.760 | 0.741 |
+
+Macro scores average over classes that have samples. The "macro avg" row in the 8-class report also
+counts the empty `LER` class, so it is lower (F1 0.648).
+
+How to read these numbers:
+
+- **Small sample.** The 95% interval for 32/39 is about 67% to 91%. Most classes have 1 to 5 images.
+- **The via scores are optimistic.** All 10 `viapinholedefect` and `viavoiddefect` images were
+  correct, but each of those classes consists of variations of one base picture that appear in both
+  training and validation. On the other 29 images, 22 were correct (75.9%).
+- **`Open_circuit` failed.** Both validation images were predicted as `Clean`.
+
+Full reports: [9 classes](docs/results/val_9class/classification_report.txt),
+[8 classes](docs/results/val_8class/classification_report.txt),
+[training history](docs/results/training_history.json).
+
+![Confusion matrix, 9 classes](docs/results/val_9class/confusion_matrix.png)
+
+### How they were produced
+
+- Code at commit `6516717`, CPU, PyTorch 2.15.0, seed 42, default settings plus `--workers 2`.
+- Training was set to 20 epochs but stopped for low memory after epoch 14. The evaluated model is the
+  best one, from **epoch 3**. Keep `--epochs 20` when repeating it, because the learning-rate
+  schedule depends on that value.
+- Evaluation: `evaluate.py --data data/processed/val`, with `--label-space training` or `phase2`.
+- This is a single run. Repeat training has not been checked for identical numbers, and the model
+  file is not stored in the repository.
 
 ## Layout
 

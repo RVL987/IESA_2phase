@@ -1,0 +1,163 @@
+{
+  "samples": 39,
+  "accuracy": 0.8205128205128205,
+  "macro_recall": 0.7595238095238096,
+  "macro_f1": 0.7408876594115907,
+  "classes": [
+    "Bridge",
+    "CMP",
+    "Clean",
+    "Cracks",
+    "LER",
+    "Opens",
+    "Other",
+    "Vias"
+  ],
+  "per_class": {
+    "Bridge": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "CMP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "Clean": {
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1-score": 0.7058823529411765,
+      "support": 8.0
+    },
+    "Cracks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "LER": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Opens": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "Other": {
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1-score": 0.8571428571428571,
+      "support": 10.0
+    },
+    "Vias": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 12.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      6,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
+  "run": {
+    "model": "model.onnx",
+    "model_sha256": "88197750137c407e206df72e93e07b5e291f879fcdf23176c4543d0db5e5847d",
+    "data": "val",
+    "label_space": "phase2",
+    "git_commit": "65167173a8d03397d17cf74b850b4915590302d2",
+    "notes": [
+      "Bridge has too few samples (4) for reliable scores.",
+      "CMP has too few samples (2) for reliable scores.",
+      "Clean has too few samples (8) for reliable scores.",
+      "Cracks has too few samples (1) for reliable scores.",
+      "The model cannot predict LER. Samples of it in this set: 0, all counted as errors.",
+      "Opens has too few samples (2) for reliable scores."
+    ]
+  }
+}
