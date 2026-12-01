@@ -1,0 +1,23 @@
+# Python environments and caches
+pack/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets and model files stay local (only their READMEs are tracked)
+/data/*
+!/data/README.md
+/models/*
+!/models/README.md
+
+# Generated outputs
+/results/
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Packaging
+*.egg-info/
