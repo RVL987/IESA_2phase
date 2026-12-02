@@ -1,0 +1,40 @@
+image,true_class,predicted_class,confidence
+bridge/Screenshot 2026-02-08 015303.png,Bridge,Bridge,0.927181
+bridge/Screenshot 2026-02-08 015320.png,Bridge,Bridge,0.473945
+bridge/Screenshot 2026-02-08 020724.png,Bridge,Other,0.667231
+bridge/Screenshot 2026-02-08 020853.png,Bridge,Bridge,0.521577
+Clean/Screenshot 2026-02-08 021535.png,Clean,Bridge,0.952644
+Clean/Screenshot 2026-02-08 022743.png,Clean,Clean,0.827883
+Clean/Screenshot 2026-02-08 024256.png,Clean,Clean,0.983132
+Clean/clean12.png,Clean,Other,0.444510
+Clean/clean14.png,Clean,Clean,0.828402
+Clean/clean5.png,Clean,Clean,0.633581
+Clean/clean7.png,Clean,Clean,0.878243
+Clean/clean_15.png,Clean,Clean,0.583149
+Crack/Screenshot 2026-02-08 024821.png,Cracks,Cracks,0.537234
+malformed_via/Screenshot 2026-02-08 015445.png,Vias,Vias,0.780037
+malformed_via/Screenshot 2026-02-08 021742.png,Vias,Bridge,0.847646
+Open_circuit/Screenshot 2026-02-08 021231.png,Opens,Clean,0.514049
+Open_circuit/Screenshot 2026-02-08 023544.png,Opens,Clean,0.518311
+Other/Screenshot 2026-02-08 013327.png,Other,Other,0.892641
+Other/Screenshot 2026-02-08 013512.png,Other,Other,0.862083
+Other/Screenshot 2026-02-08 013533.png,Other,Other,0.939301
+Other/Screenshot 2026-02-08 014708.png,Other,Other,0.855415
+Other/Screenshot 2026-02-08 014805.png,Other,Other,0.961534
+Other/Screenshot 2026-02-08 015038.png,Other,Other,0.948406
+Other/Screenshot 2026-02-08 015136.png,Other,Other,0.453677
+Other/Screenshot 2026-02-08 015209.png,Other,Other,0.797412
+Other/Screenshot 2026-02-08 021907.png,Other,Clean,0.292835
+Other/Screenshot 2026-02-08 023152.png,Other,Other,0.632156
+Scratch_CMP/Screenshot 2026-02-08 015534.png,CMP,CMP,0.757653
+Scratch_CMP/Screenshot 2026-02-08 015550.png,CMP,CMP,0.704144
+viapinholedefect/11.png,Vias,Vias,0.946788
+viapinholedefect/14.png,Vias,Vias,0.942271
+viapinholedefect/16.png,Vias,Vias,0.920123
+viapinholedefect/17.png,Vias,Vias,0.929655
+viapinholedefect/3.png,Vias,Vias,0.908637
+viavoiddefect/1.png,Vias,Vias,0.940330
+viavoiddefect/14.png,Vias,Vias,0.945282
+viavoiddefect/2.png,Vias,Vias,0.918373
+viavoiddefect/4.png,Vias,Vias,0.951106
+viavoiddefect/9.png,Vias,Vias,0.965228

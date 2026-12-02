@@ -1,0 +1,191 @@
+{
+  "samples": 39,
+  "accuracy": 0.8205128205128205,
+  "macro_recall": 0.7666666666666667,
+  "macro_f1": 0.7662620603797075,
+  "classes": [
+    "bridge",
+    "Clean",
+    "Crack",
+    "malformed_via",
+    "Open_circuit",
+    "Other",
+    "Scratch_CMP",
+    "viapinholedefect",
+    "viavoiddefect"
+  ],
+  "per_class": {
+    "bridge": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "Clean": {
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1-score": 0.7058823529411765,
+      "support": 8.0
+    },
+    "Crack": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "malformed_via": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "Open_circuit": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "Other": {
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1-score": 0.8571428571428571,
+      "support": 10.0
+    },
+    "Scratch_CMP": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "viapinholedefect": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "viavoiddefect": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      6,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "run": {
+    "model": "model.onnx",
+    "model_sha256": "88197750137c407e206df72e93e07b5e291f879fcdf23176c4543d0db5e5847d",
+    "data": "val",
+    "label_space": "training",
+    "git_commit": "65167173a8d03397d17cf74b850b4915590302d2",
+    "notes": [
+      "bridge has too few samples (4) for reliable scores.",
+      "Clean has too few samples (8) for reliable scores.",
+      "Crack has too few samples (1) for reliable scores.",
+      "malformed_via has too few samples (2) for reliable scores.",
+      "Open_circuit has too few samples (2) for reliable scores.",
+      "Scratch_CMP has too few samples (2) for reliable scores.",
+      "viapinholedefect has too few samples (5) for reliable scores.",
+      "viavoiddefect has too few samples (5) for reliable scores."
+    ]
+  }
+}

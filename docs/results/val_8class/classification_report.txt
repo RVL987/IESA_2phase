@@ -1,0 +1,27 @@
+Samples:      39
+Accuracy:     0.8205
+Macro recall: 0.7595 (classes with samples)
+Macro F1:     0.7409 (classes with samples)
+
+              precision    recall  f1-score   support
+
+      Bridge      0.600     0.750     0.667         4
+         CMP      1.000     1.000     1.000         2
+       Clean      0.667     0.750     0.706         8
+      Cracks      1.000     1.000     1.000         1
+         LER      0.000     0.000     0.000         0
+       Opens      0.000     0.000     0.000         2
+       Other      0.818     0.900     0.857        10
+        Vias      1.000     0.917     0.957        12
+
+    accuracy                          0.821        39
+   macro avg      0.636     0.665     0.648        39
+weighted avg      0.793     0.821     0.804        39
+
+Notes:
+- Bridge has too few samples (4) for reliable scores.
+- CMP has too few samples (2) for reliable scores.
+- Clean has too few samples (8) for reliable scores.
+- Cracks has too few samples (1) for reliable scores.
+- The model cannot predict LER. Samples of it in this set: 0, all counted as errors.
+- Opens has too few samples (2) for reliable scores.

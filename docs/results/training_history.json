@@ -1,0 +1,106 @@
+{
+  "settings": {
+    "data": "data/processed",
+    "output": "models/run",
+    "classes": "configs/classes.yaml",
+    "epochs": 20,
+    "batch_size": 32,
+    "img_size": 224,
+    "lr": 0.0003,
+    "label_smoothing": 0.1,
+    "workers": 2,
+    "seed": 42,
+    "no_pretrained": false,
+    "overwrite": false
+  },
+  "git_commit": "65167173a8d03397d17cf74b850b4915590302d2",
+  "torch": "2.15.0+cpu",
+  "dataset_manifest_sha256": "eb32d276b50af3b1b8a1a32920a143b9400a2150cf568375891fbda5a2a6078c",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5937622079142817,
+      "val_accuracy": 0.6666666666666666,
+      "val_macro_f1": 0.6424630924630925
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6593418377063892,
+      "val_accuracy": 0.7948717948717948,
+      "val_macro_f1": 0.7413943355119826
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5293953773533856,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7662620603797075
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5087771394870899,
+      "val_accuracy": 0.7948717948717948,
+      "val_macro_f1": 0.738946399815965
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.504921369905825,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7535155476331946
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4974290077862916,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7540257648953301
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4937358104299616,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7540257648953301
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.4912695633305444,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7540257648953301
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4910393616711652,
+      "val_accuracy": 0.7948717948717948,
+      "val_macro_f1": 0.6188071188071187
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.49048939137988623,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7540257648953301
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.48900821541856837,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.7535155476331946
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.48854862991085757,
+      "val_accuracy": 0.7948717948717948,
+      "val_macro_f1": 0.7120867670739793
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.4873286013956423,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.753968253968254
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.4872390583532828,
+      "val_accuracy": 0.8205128205128205,
+      "val_macro_f1": 0.6609229550406021
+    }
+  ],
+  "note": "Set to 20 epochs; the process was stopped for low memory after epoch 14."
+}

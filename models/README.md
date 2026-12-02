@@ -13,4 +13,5 @@ exported from a class named `DummyModel`. It does not take images. The values in
 layer, which indicates it was never trained. Do not use or cite either file as a project result.
 
 New models are written to `models/run/` by `phase1_training/train.py` and `export_onnx.py`. Those
-ONNX files carry their class names and input size.
+ONNX files carry their class names and input size. The results in the main README come from a
+model in that folder.
